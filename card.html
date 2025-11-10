@@ -1,0 +1,159 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title> Cards</title>
+<style>
+  
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    height:100vh;
+    width:100vw;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    font-family:bold;
+    padding:30px 10px;
+  }
+
+  .card{
+    width:320px;
+    background:white;
+    border: 2px solid rgb(128, 3, 3);
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    overflow:hidden;
+    text-align:center;
+    transition:transform .25s, box-shadow .25s;
+  }
+
+
+  .card__top{
+    background-color:blue;
+    height:90px;
+    position:relative;
+  }
+
+  .avatar{
+    width:100px;
+    height:100px;
+    border-radius:50%; 
+    border: 3px solid white;
+    outline: 3px solid blue;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-50px;
+    background-size:cover;
+    background-position:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.25);
+  }
+
+  .card__body{
+    padding:60px 20px 20px;
+  }
+
+  
+
+  .socials{
+    margin-top:14px;
+    display:flex;
+    justify-content:center;
+    gap:12px;
+  }
+  .socials a{
+    width:30px;
+    height:30px;
+    border: 2px double black;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .socials a:hover{
+    transform:scale(1.15);
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  }
+  .socials img{width:20px;height:20px;filter:none;}
+
+  .actions{
+    margin-top:16px;
+    display:flex;
+    justify-content:center;
+    gap:10px;
+  }
+  .btn{
+    padding:10px 16px;
+    border-radius:999px;
+    border:none;
+    cursor:pointer;
+    font-weight:600;
+    min-width:120px;
+    transition:all .2s;
+  }
+  .btn--primary{
+    background:linear-gradient(90deg,#0069ff,#1e90ff);
+    color:#fff;
+  }
+  
+  .btn--ghost{
+    background:transparent;
+    border:2px solid #007bff;
+    color:#007bff;
+  }
+  .btn--ghost:hover{
+    background:#007bff;
+    color:#fff;
+  }
+
+  .stats{
+    display:flex;
+    justify-content:space-around;
+    padding:14px 18px;
+    border-top:1px solid rgba(0,0,0,0.05);
+    background:linear-gradient(180deg,rgba(255,255,255,0.7),rgba(245,245,245,0.8));
+  }
+  .stat{font-size:13px;color:var(--muted);}
+  .stat strong{display:block;font-size:15px;color:#000;}
+</style> 
+</head> 
+<body> 
+ 
+<div id="cardContainer">
+  <!-- <div class="card">
+    <div class="card__top">
+      <div class="avatar"></div>
+    </div>
+    <div class="card__body">
+      <h2 class="name"></h2>
+      <div class="role"></div>
+      <div class="socials">
+        
+          <a href="#" style="background:blue;">
+            <img src="icons">
+          </a>
+      
+      </div>
+      <div class="actions">
+        <button class="btn btn--primary">Subscribe</button>
+        <button class="btn btn--ghost">Message</button>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong></strong>Subscribers</div>
+      <div class="stat"><strong></strong>Followers</div>
+      <div class="stat"><strong></strong>Likes</div>
+    </div>
+  </div> -->
+</div> 
+<script src="card.js"></script> 
+ 
+</body>
+</html> 
+
+
